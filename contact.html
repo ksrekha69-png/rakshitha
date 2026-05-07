@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Rakshitha</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Rakshitha.</a>
+            <button class="hamburger" aria-label="Toggle Navigation">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="education.html" class="nav-link">Education</a></li>
+                <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" style="padding-top: 120px;">
+        <div class="container animate-on-scroll">
+            <div style="text-align: center; max-width: 600px; margin: 0 auto 3rem auto;">
+                <h2 class="text-gradient">Get In Touch</h2>
+                <p class="text-muted">Have a question or want to work together? Leave your details and I'll get back to you as soon as possible.</p>
+            </div>
+            
+            <div style="display: flex; flex-wrap: wrap; gap: 4rem; justify-content: center;">
+                <div style="flex: 1; min-width: 300px; max-width: 400px;">
+                    <div class="card" style="margin-bottom: 2rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <div style="width: 50px; height: 50px; border-radius: 50%; background: rgba(59, 130, 246, 0.1); display: flex; justify-content: center; align-items: center; color: var(--accent-primary); font-size: 1.5rem;">
+                                <i class='bx bx-envelope'></i>
+                            </div>
+                            <div>
+                                <h3 style="font-size: 1.25rem;">Email</h3>
+                                <a href="mailto:hello@example.com" class="text-muted" style="text-decoration: underline;">hello@example.com</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <div style="width: 50px; height: 50px; border-radius: 50%; background: rgba(139, 92, 246, 0.1); display: flex; justify-content: center; align-items: center; color: var(--accent-secondary); font-size: 1.5rem;">
+                                <i class='bx bx-map'></i>
+                            </div>
+                            <div>
+                                <h3 style="font-size: 1.25rem;">Location</h3>
+                                <p class="text-muted">Available Worldwide (Remote)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="flex: 1; min-width: 300px; max-width: 600px;">
+                    <form class="contact-form" action="mailto:hello@example.com" method="post" enctype="text/plain">
+                        <div class="form-group">
+                            <label for="name" class="text-muted">Name</label>
+                            <input type="text" id="name" name="name" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" class="text-muted">Email</label>
+                            <input type="email" id="email" name="email" class="form-control" placeholder="your.email@example.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" class="text-muted">Message</label>
+                            <textarea id="message" name="message" class="form-control" rows="5" placeholder="Your message..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="margin-top: 1rem; width: 100%;">
+                            <i class='bx bx-send'></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer animate-on-scroll">
+        <div class="container">
+            <div class="social-links">
+                <a href="#" class="social-link" aria-label="LinkedIn"><i class='bx bxl-linkedin-square'></i></a>
+                <a href="#" class="social-link" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                <a href="#" class="social-link" aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
+            </div>
+            <p class="text-muted">&copy; 2026 Rakshitha. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
